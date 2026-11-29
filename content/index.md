@@ -3,7 +3,7 @@ title: John Ferrel
 draft: false
 tags:
 created: 2025-12-11 22:12
-modified: 2026-11-09 00:21
+modified: 2026-11-30 00:49
 ---
 >**O God, I could be bounded in a nutshell, and count myself a king of infinite space, were it not that I have bad dreams.**
 >— William Shakespeare, _Hamlet_, Act 2, Scene 2
@@ -15,7 +15,7 @@ This site collects project notes, research questions, reading notes, and small i
 ## Selected Writing
 
 - [[Workspace-first Personal AI - Building Small, Independent Bots with OpenCode and cc-connect]] — 用 OpenCode、cc-connect 与独立工作目录搭建个人 AI Bot。
-- [[Building KnowledgeBase with Opencode]] — 从 OpenCode Web 与 Git 出发，搭建知识库内容生产工作台。
+- [[Understanding Functionals and Operators]] — 从全局均值和滚动均值出发，理解泛函、算子与函数空间。
 - [[Why Multicollinearity Gets Less Attention in Time Series Forecasting]] — 从线性模型到机器学习，理解共线性问题的变化。
 - [[Backtesting and Strategy Validation]] — 回测、模拟盘和实盘分别能提供哪些证据。
 - [[Lightweight cicd for intranet saas-copilot]] — 内网项目的轻量交付实践。
@@ -25,7 +25,7 @@ This site collects project notes, research questions, reading notes, and small i
 - **AI & Agents** — [[Agent and Skills Development]] · [[AI Coding in a Tiny Team]] · [[Conversation First or Workspace First]]
 - **Knowledge Workflows** — OpenCode 知识库系列：[[Building KnowledgeBase with Opencode]] → [[Building KnowledgeBase with OpenCode 2 - Docker and SFTPGo]] → [[Building KnowledgeBase with OpenCode 3 - CC Connect]]
 - **Forecasting & Quant** — [[Forecasting Principles and Practice 3rd]] · [[freqtrade]] · [[Common Traders in Backtest]]
-- **Engineering & Tools** — [[Training an SDXL LoRA for Game Art Assets]] · [[uv Quick Start]] · [[GitFlow]] · [[WSL Command Cheat Sheet]]
+- **Engineering & Tools** — [[Cloudflare Tunnel + Access - Secure Remote Access to Self-hosted Services]] · [[Training an SDXL LoRA for Game Art Assets]] · [[uv Quick Start]] · [[GitFlow]] · [[WSL Command Cheat Sheet]]
 - **Reading & Notes** — [[How to Read and Note]] · [[Book Reader Skills 1 - Reading Beyond Summaries]] · [[Book Reader Skills 2 - From Tools to Methodology]]
 
 ## Interactive Lab
