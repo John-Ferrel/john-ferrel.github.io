@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fashion Buying Demo</title>
+<style>
+:root { color-scheme: light; background: #f7f3ed; color: #242c29; font: 100%/1.55 system-ui, sans-serif; }
+body { max-width: 56rem; margin: auto; padding: 2rem 1rem 4rem; }
+h1, h2 { line-height: 1.2; }
+header, section { margin-bottom: 2rem; }
+section { border-top: 1px solid #a9a89e; padding-top: .75rem; }
+fieldset { border: 0; padding: 0; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+button, select, input { font: inherit; }
+button, select { border: 1px solid #727c73; border-radius: .35rem; background: #fffdf9; color: inherit; padding: .55rem .75rem; }
+button { cursor: pointer; }
+button:hover { background: #e8e9e0; }
+.swatch {
+  display: block; max-width: 16rem; aspect-ratio: 1; margin: 0 auto .65rem; border-radius: .25rem;
+  background: #ded5cb url("./fashion-buying-knitwear.png") no-repeat;
+  background-size: 300% 200%;
+}
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: #fffdf9; }
+th, td { padding: .55rem; text-align: left; border-bottom: 1px solid #d4d1c9; }
+input { width: 6em; padding: .3rem; }
+#error { color: #8d301e; }
+</style>
+<main>
+<header>
+<h1>Fashion Buying Demo</h1>
+<p>用合成毛衫款式試一次兩兩評款和首單配平。商品圖由 AI 生成。預算 10,000 件，每手 5 件。</p>
+</header>
+<section>
+<h2>兩兩評款</h2>
+<fieldset>
+<legend>同品類下，哪款更可能暢銷？</legend>
+<div id="pair" class="pair"></div>
+</fieldset>
+<p><button id="skip" type="button">換一組</button> <button id="reset" type="button">重置試玩</button></p>
+<p id="vote-count" role="status"></p>
+</section>
+<section>
+<h2>首單配平</h2>
+<p><label>分配策略 <select id="strategy">
+<option value="0.60">均衡</option><option value="1" selected>標準</option><option value="1.55">頭部傾斜</option>
+</select></label></p>
+<p>在「鎖單」填入 5 的倍數。清空即可解除鎖定。演示用合成歷史款的銷量校準分配斜率。</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">款式</th><th scope="col">排名</th><th scope="col">建議件數</th><th scope="col">鎖單</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+<p id="total" role="status"></p>
+<p id="error" role="alert"></p>
+</section>
+</main>
+<script>
+"use strict";
+const BUDGET = 10000;
+const LOT = 5;
+const styles = [
+  {name:"霧藍圓領",price:690},
+  {name:"深綠短開衫",price:790},
+  {name:"炭灰半拉鍊",price:890},
+  {name:"奶油高領",price:690},
+  {name:"磚紅圓領",price:690},
+  {name:"灰紫開衫",price:790},
+];
+const historical = new Map([[4, 1400], [5, 650]]);
+const pairs = styles.flatMap((_, a) => styles.slice(a+1).map((_, i) => [a,a+i+1]));
+const seed = [[0,1,6],[0,4,7],[1,4,5],[4,5,7],[2,5,4],[3,0,5],[1,2,6],[5,3,4],[2,3,5]];
+let votes = [], pairNumber = 0;
+const locks = new Map();
+function fit(matches) {
+  let strength = styles.map(() => 1);
+  const wins = styles.map(() => .375);
+  matches.forEach(([winner,, count]) => { wins[winner] += count; });
+  for (let k=0; k<100; k++) {
+    const denom = strength.map(s => .75/(s+1));
+    for (const [a,b,count] of matches) {
+      const share = count/(strength[a]+strength[b]);
+      denom[a] += share;
+      denom[b] += share;
+    }
+    strength = strength.map((s,i) => .55*s+.45*wins[i]/denom[i]);
+    const gm = Math.exp(strength.reduce((sum,s) => sum+Math.log(s),0)/strength.length);
+    strength = strength.map(s => s/gm);
+  }
+  return strength.map(Math.log);
+}
+function allocate(scores, fixed, multiplier) {
+  const remaining = BUDGET-[...fixed.values()].reduce((sum,n) => sum+n,0);
+  const open = scores.map((_,i) => i).filter(i => !historical.has(i) && !fixed.has(i));
+  if (remaining<0 || (!open.length && remaining!==0)) return null;
+  const result = new Map(fixed);
+  if (!open.length) return result;
+  const anchorGap = scores[4]-scores[5];
+  const slope = anchorGap>0.05 ? Math.max(.45,Math.min(2.5,Math.log(historical.get(4)/historical.get(5))/anchorGap)) : 1;
+  const weights = open.map(i => Math.exp(scores[i]*slope*multiplier));
+  const sum = weights.reduce((a,b) => a+b,0);
+  const quotas = open.map((i,k) => ({i, hands:remaining/LOT*weights[k]/sum}));
+  let extra = remaining/LOT;
+  quotas.forEach(q => {
+    const whole = Math.floor(q.hands);
+    result.set(q.i,whole*LOT);
+    extra -= whole;
+  });
+  quotas.sort((a,b) => (b.hands%1)-(a.hands%1) || a.i-b.i);
+  for (const q of quotas.slice(0,extra)) result.set(q.i,result.get(q.i)+LOT);
+  return result;
+}
+const byId = id => document.getElementById(id);
+function showPair() {
+  const pair = pairs[pairNumber % pairs.length];
+  byId("pair").replaceChildren(...pair.map((id, index) => {
+    const style = styles[id];
+    const button = document.createElement("button");
+    button.type = "button";
+    const swatch = document.createElement("span");
+    swatch.className = "swatch";
+    swatch.style.backgroundPositionX = (id % 3) * 50 + "%";
+    swatch.style.backgroundPositionY = (id < 3 ? 0 : 100) + "%";
+    button.append(swatch, style.name + " · ¥" + style.price);
+    button.addEventListener("click", () => {
+      votes.push([id,pair[1-index],1]);
+      nextPair();
+      showAllocation();
+    });
+    return button;
+  }));
+  byId("vote-count").textContent = "本次投票：" + votes.length;
+}
+function nextPair() {
+  const restoreFocus = byId("pair").contains(document.activeElement);
+  pairNumber++;
+  showPair();
+  if (restoreFocus) byId("pair").firstElementChild.focus();
+}
+function showAllocation() {
+  const scores = fit(seed.concat(votes));
+  const order = [0,1,2,3].sort((a,b) => scores[b]-scores[a] || a-b);
+  const fixed = new Map();
+  let error = "";
+  for (const [i,input] of locks) {
+    input.removeAttribute("aria-invalid");
+    if (!input.value && !input.validity.badInput) continue;
+    if (!input.validity.valid || !Number.isInteger(input.valueAsNumber)) {
+      input.setAttribute("aria-invalid","true");
+      error = "鎖單請填 0 至 10,000 之間的整手件數。";
+    } else fixed.set(i,input.valueAsNumber);
+  }
+  const result = error ? null : allocate(scores,fixed,Number(byId("strategy").value));
+  for (let i=0; i<4; i++) {
+    byId("rank-"+i).textContent = order.indexOf(i)+1;
+    byId("quantity-"+i).textContent = result ? result.get(i).toLocaleString("en") : "—";
+  }
+  byId("error").textContent = error || (result ? "" : "已鎖件數超出預算，或全部鎖定後仍有剩餘件數。");
+  byId("total").textContent = result ? "總件數 " + [...result.values()].reduce((a,b)=>a+b,0).toLocaleString("en") + " / 10,000" : "";
+}
+styles.slice(0,4).forEach((style,i) => {
+  const row = byId("rows").insertRow();
+  row.insertCell().textContent = style.name;
+  row.insertCell().id = "rank-"+i;
+  row.insertCell().id = "quantity-"+i;
+  const input = document.createElement("input");
+  input.type = "number"; input.min = 0; input.max = BUDGET; input.step = LOT; input.inputMode = "numeric";
+  input.setAttribute("aria-label",style.name+" 鎖單件數");
+  row.insertCell().append(input);
+  locks.set(i,input);
+  input.addEventListener("input",showAllocation);
+});
+byId("skip").addEventListener("click",nextPair);
+byId("strategy").addEventListener("change",showAllocation);
+byId("reset").addEventListener("click",() => {
+  votes = []; pairNumber = 0; byId("strategy").value = "1";
+  locks.forEach(input => { input.value = ""; });
+  showPair(); showAllocation();
+});
+showPair();
+showAllocation();
+</script>

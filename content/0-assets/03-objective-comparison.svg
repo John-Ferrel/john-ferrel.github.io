@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="552" viewBox="0 0 800 552" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<rect width="800" height="552" rx="14" fill="white"/>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7" fill="#94a3b8"/></marker><marker id="green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7" fill="#0d9488"/></marker></defs>
+<text x="400" y="37" font-size="24" fill="#263445" text-anchor="middle" font-weight="600">Tweedie 改变了什么？</text>
+<text x="371" y="87" font-size="20" fill="#263445" text-anchor="middle" font-weight="600">默认 LightGBM</text>
+<text x="636" y="87" font-size="20" fill="#0d9488" text-anchor="middle" font-weight="600">Tweedie LightGBM</text>
+<rect x="25" y="110" width="195" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<text x="38" y="139" font-size="17" fill="#263445" text-anchor="start" font-weight="550">Target</text>
+<rect x="230" y="110" width="545" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<text x="502.5" y="139" font-size="17" fill="#263445" text-anchor="middle" font-weight="400">未来四周累计销量</text>
+<rect x="25" y="166" width="195" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<text x="38" y="195" font-size="17" fill="#263445" text-anchor="start" font-weight="550">Label</text>
+<rect x="230" y="166" width="545" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<text x="502.5" y="195" font-size="17" fill="#263445" text-anchor="middle" font-weight="400">实际销量（非负）</text>
+<rect x="25" y="222" width="195" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<text x="38" y="251" font-size="17" fill="#263445" text-anchor="start" font-weight="550">Architecture</text>
+<rect x="230" y="222" width="545" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<text x="502.5" y="251" font-size="17" fill="#263445" text-anchor="middle" font-weight="400">Boosted Decision Trees</text>
+<rect x="25" y="278" width="195" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<text x="38" y="307" font-size="17" fill="#263445" text-anchor="start" font-weight="550">Link Function</text>
+<rect x="230" y="278" width="260" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<rect x="500" y="278" width="275" height="46" rx="7" fill="#effaf8" stroke="#0d9488"/>
+<text x="360" y="307" font-size="17" fill="#64748b" text-anchor="middle" font-weight="400">加法结构 · Identity</text>
+<text x="637.5" y="307" font-size="17" fill="#0d9488" text-anchor="middle" font-weight="550">乘法结构 · Log-link</text>
+<rect x="25" y="334" width="195" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<text x="38" y="363" font-size="17" fill="#263445" text-anchor="start" font-weight="550">Loss Function</text>
+<rect x="230" y="334" width="260" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<rect x="500" y="334" width="275" height="46" rx="7" fill="#effaf8" stroke="#0d9488"/>
+<text x="360" y="363" font-size="17" fill="#64748b" text-anchor="middle" font-weight="400">Squared Error</text>
+<text x="637.5" y="363" font-size="17" fill="#0d9488" text-anchor="middle" font-weight="550">Tweedie Loss</text>
+<rect x="25" y="390" width="195" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<text x="38" y="419" font-size="17" fill="#263445" text-anchor="start" font-weight="550">Gradient / Hessian</text>
+<rect x="230" y="390" width="260" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<rect x="500" y="390" width="275" height="46" rx="7" fill="#effaf8" stroke="#0d9488"/>
+<text x="360" y="419" font-size="17" fill="#64748b" text-anchor="middle" font-weight="400">L2 对应的导数</text>
+<text x="637.5" y="419" font-size="17" fill="#0d9488" text-anchor="middle" font-weight="550">Tweedie 对应的导数</text>
+<rect x="25" y="446" width="195" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<text x="38" y="475" font-size="17" fill="#263445" text-anchor="start" font-weight="550">Metric</text>
+<rect x="230" y="446" width="545" height="46" rx="7" fill="#f4f7fa" stroke="#cbd5e1"/>
+<text x="502.5" y="475" font-size="17" fill="#263445" text-anchor="middle" font-weight="400">WAPE / Bias / MAE 等</text>
+<text x="400" y="528" font-size="15" fill="#64748b" text-anchor="middle" font-weight="400">共享灰色行保持不变；绿色单元格表示训练机制的改变。</text>
+</svg>

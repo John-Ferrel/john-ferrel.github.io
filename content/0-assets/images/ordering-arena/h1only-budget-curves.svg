@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="440" viewBox="0 0 1080 440">
+<rect width="100%" height="100%" fill="#FAF9F6"/>
+<text x="54" y="32" font-family="Georgia,serif" font-size="18" fill="#122744">H1-Only Early-Sales Signal Recovery · Budget Curves</text>
+<text x="54" y="52" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#687383">Source: reports/h1only-evaluation.json | 10 seeds (11..139) · 84 SKUs (24 anchors + 60 new, incl. 17 H2-zero) · 12 simulated personas, noise=0.62</text>
+<text x="54" y="76" font-family="Georgia,serif" font-size="14" fill="#1B365D">NDCG@20% (Mean ± 1 SD)</text>
+<line x1="54" y1="92.0" x2="514" y2="92.0" stroke="#E4E7EB"/>
+<text x="46" y="95.5" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">0.85</text>
+<line x1="54" y1="155.2" x2="514" y2="155.2" stroke="#E4E7EB"/>
+<text x="46" y="158.8" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">0.70</text>
+<line x1="54" y1="218.5" x2="514" y2="218.5" stroke="#E4E7EB"/>
+<text x="46" y="222.0" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">0.55</text>
+<line x1="54" y1="281.8" x2="514" y2="281.8" stroke="#E4E7EB"/>
+<text x="46" y="285.2" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">0.40</text>
+<line x1="54" y1="345.0" x2="514" y2="345.0" stroke="#E4E7EB"/>
+<text x="46" y="348.5" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">0.25</text>
+<line x1="54" y1="345" x2="514" y2="345" stroke="#9AA1AB"/>
+<text x="54.0" y="362" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#5B6572">60</text>
+<text x="169.0" y="362" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#5B6572">120</text>
+<text x="284.0" y="362" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#5B6572">240</text>
+<text x="399.0" y="362" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#5B6572">360</text>
+<text x="514.0" y="362" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#5B6572">720</text>
+<line x1="54" y1="205.0" x2="514" y2="205.0" stroke="#B84A39" stroke-dasharray="6 4" stroke-width="1.4" opacity=".85"/>
+<text x="510" y="199.0" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#B84A39">H1 Sales 0.582</text>
+<line x1="50.0" y1="207.3" x2="50.0" y2="345.0" stroke="#B08A52" stroke-width="1.2" opacity=".45"/>
+<line x1="165.0" y1="169.2" x2="165.0" y2="345.0" stroke="#B08A52" stroke-width="1.2" opacity=".45"/>
+<line x1="280.0" y1="153.4" x2="280.0" y2="306.8" stroke="#B08A52" stroke-width="1.2" opacity=".45"/>
+<line x1="395.0" y1="132.1" x2="395.0" y2="226.2" stroke="#B08A52" stroke-width="1.2" opacity=".45"/>
+<line x1="510.0" y1="148.3" x2="510.0" y2="221.4" stroke="#B08A52" stroke-width="1.2" opacity=".45"/>
+<polyline points="54.0,276.5 169.0,257.3 284.0,230.1 399.0,179.1 514.0,184.9" fill="none" stroke="#B08A52" stroke-width="2.3"/>
+<circle cx="54.0" cy="276.5" r="3.6" fill="#B08A52" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="169.0" cy="257.3" r="3.6" fill="#B08A52" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="284.0" cy="230.1" r="3.6" fill="#B08A52" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="399.0" cy="179.1" r="3.6" fill="#B08A52" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="514.0" cy="184.9" r="3.6" fill="#B08A52" stroke="#FAF9F6" stroke-width="1.2"/>
+<line x1="58.0" y1="216.2" x2="58.0" y2="345.0" stroke="#1B365D" stroke-width="1.2" opacity=".45"/>
+<line x1="173.0" y1="190.8" x2="173.0" y2="345.0" stroke="#1B365D" stroke-width="1.2" opacity=".45"/>
+<line x1="288.0" y1="119.1" x2="288.0" y2="278.3" stroke="#1B365D" stroke-width="1.2" opacity=".45"/>
+<line x1="403.0" y1="114.8" x2="403.0" y2="219.1" stroke="#1B365D" stroke-width="1.2" opacity=".45"/>
+<line x1="518.0" y1="102.1" x2="518.0" y2="201.3" stroke="#1B365D" stroke-width="1.2" opacity=".45"/>
+<polyline points="54.0,300.1 169.0,269.9 284.0,198.7 399.0,167.0 514.0,151.7" fill="none" stroke="#1B365D" stroke-width="2.3"/>
+<circle cx="54.0" cy="300.1" r="3.6" fill="#1B365D" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="169.0" cy="269.9" r="3.6" fill="#1B365D" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="284.0" cy="198.7" r="3.6" fill="#1B365D" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="399.0" cy="167.0" r="3.6" fill="#1B365D" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="514.0" cy="151.7" r="3.6" fill="#1B365D" stroke="#FAF9F6" stroke-width="1.2"/>
+<text x="514" y="378" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">Votes per category</text>
+<text x="574" y="76" font-family="Georgia,serif" font-size="14" fill="#1B365D">Top-20% Volume Capture (Mean ± 1 SD)</text>
+<line x1="574" y1="92.0" x2="1034" y2="92.0" stroke="#E4E7EB"/>
+<text x="566" y="95.5" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">72%</text>
+<line x1="574" y1="155.2" x2="1034" y2="155.2" stroke="#E4E7EB"/>
+<text x="566" y="158.8" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">59%</text>
+<line x1="574" y1="218.5" x2="1034" y2="218.5" stroke="#E4E7EB"/>
+<text x="566" y="222.0" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">46%</text>
+<line x1="574" y1="281.8" x2="1034" y2="281.8" stroke="#E4E7EB"/>
+<text x="566" y="285.2" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">33%</text>
+<line x1="574" y1="345.0" x2="1034" y2="345.0" stroke="#E4E7EB"/>
+<text x="566" y="348.5" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">20%</text>
+<line x1="574" y1="345" x2="1034" y2="345" stroke="#9AA1AB"/>
+<text x="574.0" y="362" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#5B6572">60</text>
+<text x="689.0" y="362" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#5B6572">120</text>
+<text x="804.0" y="362" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#5B6572">240</text>
+<text x="919.0" y="362" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#5B6572">360</text>
+<text x="1034.0" y="362" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#5B6572">720</text>
+<line x1="574" y1="128.2" x2="1034" y2="128.2" stroke="#B84A39" stroke-dasharray="6 4" stroke-width="1.4" opacity=".85"/>
+<text x="1030" y="122.2" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#B84A39">H1 Sales 64.6%</text>
+<line x1="570.0" y1="186.8" x2="570.0" y2="304.7" stroke="#B08A52" stroke-width="1.2" opacity=".45"/>
+<line x1="685.0" y1="186.8" x2="685.0" y2="294.9" stroke="#B08A52" stroke-width="1.2" opacity=".45"/>
+<line x1="800.0" y1="162.2" x2="800.0" y2="243.9" stroke="#B08A52" stroke-width="1.2" opacity=".45"/>
+<line x1="915.0" y1="144.9" x2="915.0" y2="214.1" stroke="#B08A52" stroke-width="1.2" opacity=".45"/>
+<line x1="1030.0" y1="151.5" x2="1030.0" y2="189.9" stroke="#B08A52" stroke-width="1.2" opacity=".45"/>
+<polyline points="574.0,245.8 689.0,240.8 804.0,203.0 919.0,179.5 1034.0,170.7" fill="none" stroke="#B08A52" stroke-width="2.3"/>
+<circle cx="574.0" cy="245.8" r="3.6" fill="#B08A52" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="689.0" cy="240.8" r="3.6" fill="#B08A52" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="804.0" cy="203.0" r="3.6" fill="#B08A52" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="919.0" cy="179.5" r="3.6" fill="#B08A52" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="1034.0" cy="170.7" r="3.6" fill="#B08A52" stroke="#FAF9F6" stroke-width="1.2"/>
+<line x1="578.0" y1="220.1" x2="578.0" y2="334.3" stroke="#1B365D" stroke-width="1.2" opacity=".45"/>
+<line x1="693.0" y1="181.7" x2="693.0" y2="281.1" stroke="#1B365D" stroke-width="1.2" opacity=".45"/>
+<line x1="808.0" y1="164.2" x2="808.0" y2="235.0" stroke="#1B365D" stroke-width="1.2" opacity=".45"/>
+<line x1="923.0" y1="153.6" x2="923.0" y2="196.2" stroke="#1B365D" stroke-width="1.2" opacity=".45"/>
+<line x1="1038.0" y1="156.2" x2="1038.0" y2="187.3" stroke="#1B365D" stroke-width="1.2" opacity=".45"/>
+<polyline points="574.0,277.2 689.0,231.4 804.0,199.6 919.0,174.9 1034.0,171.7" fill="none" stroke="#1B365D" stroke-width="2.3"/>
+<circle cx="574.0" cy="277.2" r="3.6" fill="#1B365D" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="689.0" cy="231.4" r="3.6" fill="#1B365D" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="804.0" cy="199.6" r="3.6" fill="#1B365D" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="919.0" cy="174.9" r="3.6" fill="#1B365D" stroke="#FAF9F6" stroke-width="1.2"/>
+<circle cx="1034.0" cy="171.7" r="3.6" fill="#1B365D" stroke="#FAF9F6" stroke-width="1.2"/>
+<text x="1034" y="378" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">Votes per category</text>
+<circle cx="62" cy="392" r="4" fill="#B08A52"/><text x="72" y="395.5" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#1B2430">Random Sampling (Weighted BT)</text>
+<circle cx="285" cy="392" r="4" fill="#1B365D"/><text x="295" y="395.5" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#1B2430">Active Sampling (Weighted BT)</text>
+<line x1="505" y1="392" x2="527" y2="392" stroke="#B84A39" stroke-dasharray="5 3" stroke-width="1.5"/><text x="534" y="395.5" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#B84A39">H1 Sales Reference (post-launch early sales)</text>
+<text x="54" y="422" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">Metrics: NDCG@20% (gain=2^rel-1, rel=5*actual/max) &amp; Top-20% Volume Capture vs held-out H2 sales. Active raises higher-budget NDCG/stability, not Capture ceiling.</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="390" viewBox="0 0 1080 390">
+<rect width="100%" height="100%" fill="#FAF9F6"/>
+<text x="54" y="32" font-family="Georgia,serif" font-size="18" fill="#122744">H1-Only Allocation Audit · Head Under-Allocation vs Tail Over-Allocation</text>
+<text x="54" y="52" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#687383">Source: reports/h1only-evaluation.json (allocation_audit) | 360 active votes/category, 10-seed mean Weighted BT vs H2 actual share</text>
+<text x="54" y="86" font-family="Georgia,serif" font-size="14" fill="#1B365D">Dresses (b=0.402, R²=0.323, shrink=17.6%)</text>
+<line x1="303.2" y1="102" x2="303.2" y2="305" stroke="#5B6572" stroke-width="1.2"/>
+<line x1="73.2" y1="102" x2="73.2" y2="305" stroke="#E4E7EB" stroke-width="1"/>
+<text x="73.2" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">-60%</text>
+<line x1="149.8" y1="102" x2="149.8" y2="305" stroke="#E4E7EB" stroke-width="1"/>
+<text x="149.8" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">-40%</text>
+<line x1="226.5" y1="102" x2="226.5" y2="305" stroke="#E4E7EB" stroke-width="1"/>
+<text x="226.5" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">-20%</text>
+<text x="303.2" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">+0%</text>
+<line x1="379.8" y1="102" x2="379.8" y2="305" stroke="#E4E7EB" stroke-width="1"/>
+<text x="379.8" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">+20%</text>
+<line x1="456.5" y1="102" x2="456.5" y2="305" stroke="#E4E7EB" stroke-width="1"/>
+<text x="456.5" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">+40%</text>
+<text x="293.2" y="100" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#B84A39">← Head Gap (Top-20% pred − actual)</text>
+<text x="313.2" y="100" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#1B365D">Tail Excess (Bottom-50% pred − actual) →</text>
+<text x="54" y="122" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#1B2430">Anchor-based (Default)</text>
+<text x="514" y="122" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#687383">MAE=0.0301 · KL=0.666</text>
+<rect x="142.3" y="130" width="160.8" height="14" fill="#B84A39" opacity=".82"/>
+<text x="137.3" y="140.5" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#B84A39">-42.0%</text>
+<rect x="303.2" y="130" width="121.5" height="14" fill="#1B365D" opacity=".88"/>
+<text x="429.7" y="140.5" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#1B365D">+31.7%</text>
+<text x="54" y="182" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#1B2430">Softmax (beta=1)</text>
+<text x="514" y="182" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#687383">MAE=0.0233 · KL=0.673</text>
+<rect x="217.8" y="190" width="85.3" height="14" fill="#B84A39" opacity=".82"/>
+<text x="212.8" y="200.5" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#B84A39">-22.3%</text>
+<rect x="303.2" y="190" width="26.8" height="14" fill="#B08A52" opacity=".88"/>
+<text x="335.0" y="200.5" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#B08A52">+7.0%</text>
+<text x="54" y="242" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#1B2430">Uniform</text>
+<text x="514" y="242" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#687383">MAE=0.0355 · KL=1.038</text>
+<rect x="110.2" y="250" width="193.0" height="14" fill="#B84A39" opacity=".82"/>
+<text x="105.2" y="260.5" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#B84A39">-50.3%</text>
+<rect x="303.2" y="250" width="177.0" height="14" fill="#9AA1AB" opacity=".88"/>
+<text x="485.2" y="260.5" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#9AA1AB">+46.2%</text>
+<text x="574" y="86" font-family="Georgia,serif" font-size="14" fill="#1B365D">Knitwear (b=0.445, R²=0.601, shrink=32.8%)</text>
+<line x1="823.2" y1="102" x2="823.2" y2="305" stroke="#5B6572" stroke-width="1.2"/>
+<line x1="593.2" y1="102" x2="593.2" y2="305" stroke="#E4E7EB" stroke-width="1"/>
+<text x="593.2" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">-60%</text>
+<line x1="669.8" y1="102" x2="669.8" y2="305" stroke="#E4E7EB" stroke-width="1"/>
+<text x="669.8" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">-40%</text>
+<line x1="746.5" y1="102" x2="746.5" y2="305" stroke="#E4E7EB" stroke-width="1"/>
+<text x="746.5" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">-20%</text>
+<text x="823.2" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">+0%</text>
+<line x1="899.8" y1="102" x2="899.8" y2="305" stroke="#E4E7EB" stroke-width="1"/>
+<text x="899.8" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">+20%</text>
+<line x1="976.5" y1="102" x2="976.5" y2="305" stroke="#E4E7EB" stroke-width="1"/>
+<text x="976.5" y="321" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">+40%</text>
+<text x="813.2" y="100" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#B84A39">← Head Gap (Top-20% pred − actual)</text>
+<text x="833.2" y="100" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#1B365D">Tail Excess (Bottom-50% pred − actual) →</text>
+<text x="574" y="122" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#1B2430">Anchor-based (Default)</text>
+<text x="1034" y="122" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#687383">MAE=0.0338 · KL=0.758</text>
+<rect x="653.9" y="130" width="169.3" height="14" fill="#B84A39" opacity=".82"/>
+<text x="648.9" y="140.5" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#B84A39">-44.2%</text>
+<rect x="823.2" y="130" width="151.8" height="14" fill="#1B365D" opacity=".88"/>
+<text x="980.0" y="140.5" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#1B365D">+39.6%</text>
+<text x="574" y="182" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#1B2430">Softmax (beta=1)</text>
+<text x="1034" y="182" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#687383">MAE=0.0328 · KL=0.915</text>
+<rect x="758.3" y="190" width="64.9" height="14" fill="#B84A39" opacity=".82"/>
+<text x="753.3" y="200.5" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#B84A39">-16.9%</text>
+<rect x="823.2" y="190" width="87.7" height="14" fill="#B08A52" opacity=".88"/>
+<text x="915.8" y="200.5" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#B08A52">+22.9%</text>
+<text x="574" y="242" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#1B2430">Uniform</text>
+<text x="1034" y="242" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#687383">MAE=0.0382 · KL=1.035</text>
+<rect x="608.4" y="250" width="214.8" height="14" fill="#B84A39" opacity=".82"/>
+<text x="603.4" y="260.5" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#B84A39">-56.0%</text>
+<rect x="823.2" y="250" width="175.8" height="14" fill="#9AA1AB" opacity=".88"/>
+<text x="1003.9" y="260.5" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#9AA1AB">+45.9%</text>
+<text x="54" y="352" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#687383">Anchor-based allocation consistently under-allocates Top-20% styles (-42.0% / -44.2%) and over-allocates Bottom-50% styles (+31.7% / +39.6%).</text>
+<text x="54" y="370" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#7A8390">Softmax (beta=1) reduces structural gap and MAE, but increases KL in both categories (0.673 vs 0.666; 0.915 vs 0.758); default strategy remains unchanged pending human pilot.</text>
+</svg>
